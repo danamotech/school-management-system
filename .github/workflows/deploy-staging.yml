@@ -20,10 +20,10 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  GHCR_ORG: manlikeganga19-tech
-  BACKEND_IMAGE: ghcr.io/manlikeganga19-tech/school-management-system-backend
-  FRONTEND_IMAGE: ghcr.io/manlikeganga19-tech/school-management-system-frontend
-  NGINX_IMAGE: ghcr.io/manlikeganga19-tech/school-management-system-nginx
+  GHCR_ORG: danamotech
+  BACKEND_IMAGE: ghcr.io/danamotech/school-management-system-backend
+  FRONTEND_IMAGE: ghcr.io/danamotech/school-management-system-frontend
+  NGINX_IMAGE: ghcr.io/danamotech/school-management-system-nginx
   STAGING_DOMAIN: staging.shulehq.co.ke
 
 jobs:

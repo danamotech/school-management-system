@@ -98,7 +98,7 @@ services:
       - backend-net
 
   db-migrate:
-    image: ${BACKEND_IMAGE:-ghcr.io/manlikeganga19-tech/school-management-system-backend:${IMAGE_TAG:-main}}
+    image: ${BACKEND_IMAGE:-ghcr.io/danamotech/school-management-system-backend:${IMAGE_TAG:-main}}
     env_file:
       - path: ./.env
         required: false
@@ -115,7 +115,7 @@ services:
       - backend-net
 
   backend:
-    image: ${BACKEND_IMAGE:-ghcr.io/manlikeganga19-tech/school-management-system-backend:${IMAGE_TAG:-main}}
+    image: ${BACKEND_IMAGE:-ghcr.io/danamotech/school-management-system-backend:${IMAGE_TAG:-main}}
     container_name: sms-backend
     env_file:
       - path: ./.env
@@ -159,7 +159,7 @@ services:
       - backend-net
 
   frontend:
-    image: ${FRONTEND_IMAGE:-ghcr.io/manlikeganga19-tech/school-management-system-frontend:${IMAGE_TAG:-main}}
+    image: ${FRONTEND_IMAGE:-ghcr.io/danamotech/school-management-system-frontend:${IMAGE_TAG:-main}}
     container_name: sms-frontend
     env_file:
       - path: ./.env
@@ -193,7 +193,7 @@ services:
       - frontend-net
 
   nginx:
-    image: ${NGINX_IMAGE:-ghcr.io/manlikeganga19-tech/school-management-system-nginx:${IMAGE_TAG:-main}}
+    image: ${NGINX_IMAGE:-ghcr.io/danamotech/school-management-system-nginx:${IMAGE_TAG:-main}}
     container_name: sms-nginx
     env_file:
       - path: ./.env
@@ -228,7 +228,7 @@ services:
     # /public/tls-authorize ask endpoint. Certs persist in caddy_data.
     # Custom image (deploy/caddy/Dockerfile) — stock Caddy has no DNS
     # plugins; this one bundles caddy-dns/cloudflare for wildcard DNS-01.
-    image: ${CADDY_IMAGE:-ghcr.io/manlikeganga19-tech/school-management-system-caddy:${IMAGE_TAG:-main}}
+    image: ${CADDY_IMAGE:-ghcr.io/danamotech/school-management-system-caddy:${IMAGE_TAG:-main}}
     container_name: sms-caddy
     environment:
       ACME_EMAIL: ${ACME_EMAIL:?ACME_EMAIL must be set in production .env}

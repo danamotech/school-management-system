@@ -3,8 +3,8 @@
 > Multi-tenant SaaS platform for Kenyan schools. Manage enrolments, fees, M-Pesa billing, staff, and compliance from a single cloud dashboard.
 
 <p align="center">
-  <a href="https://github.com/ManLikeGanga19-tech/school-management-system/actions/workflows/ci.yml">
-    <img src="https://github.com/ManLikeGanga19-tech/school-management-system/actions/workflows/ci.yml/badge.svg?branch=staging" alt="CI" />
+  <a href="https://github.com/danamotech/school-management-system/actions/workflows/ci.yml">
+    <img src="https://github.com/danamotech/school-management-system/actions/workflows/ci.yml/badge.svg?branch=staging" alt="CI" />
   </a>
   <img src="https://img.shields.io/badge/python-3.12-blue?logo=python" alt="Python 3.12" />
   <img src="https://img.shields.io/badge/next.js-16-black?logo=next.js" alt="Next.js 16" />
@@ -271,7 +271,7 @@ Everything runs inside Docker Compose — no local Python or Node installation r
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/ManLikeGanga19-tech/school-management-system.git
+git clone https://github.com/danamotech/school-management-system.git
 cd school-management-system
 ```
 
@@ -605,9 +605,9 @@ Push / PR to main or staging
 **Image naming convention:**
 
 ```
-ghcr.io/manlikeganga19-tech/school-management-system-backend:sha-a1b2c3d
-ghcr.io/manlikeganga19-tech/school-management-system-frontend:staging-latest
-ghcr.io/manlikeganga19-tech/school-management-system-nginx:latest
+ghcr.io/danamotech/school-management-system-backend:sha-a1b2c3d
+ghcr.io/danamotech/school-management-system-frontend:staging-latest
+ghcr.io/danamotech/school-management-system-nginx:latest
 ```
 
 **GitHub Environment secrets required:**

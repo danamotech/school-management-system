@@ -7,9 +7,9 @@ This project deploys from GitHub Actions to two Docker hosts over SSH:
 - `shulehq.co.ke` (production)
 
 Images are built in CI and pushed to GHCR:
-- `ghcr.io/manlikeganga19-tech/school-management-system-backend`
-- `ghcr.io/manlikeganga19-tech/school-management-system-frontend`
-- `ghcr.io/manlikeganga19-tech/school-management-system-nginx`
+- `ghcr.io/danamotech/school-management-system-backend`
+- `ghcr.io/danamotech/school-management-system-frontend`
+- `ghcr.io/danamotech/school-management-system-nginx`
 
 Deployments are commit-pinned using a short SHA tag (example: `a1b2c3d`).
 
