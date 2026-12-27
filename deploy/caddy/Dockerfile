@@ -6,7 +6,7 @@
 # xcaddy, then copy the binary onto the slim runtime image.
 #
 # Built + pushed by CI (ci.yml) as
-# ghcr.io/manlikeganga19-tech/school-management-system-caddy, same as the
+# ghcr.io/danamotech/school-management-system-caddy, same as the
 # nginx image. The Caddyfile is mounted at deploy time (docker-compose.prod).
 
 FROM caddy:2-builder-alpine AS builder
