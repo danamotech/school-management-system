@@ -66,3 +66,7 @@ shulehq.co.ke, *.shulehq.co.ke {
 #     root * /srv/marketing/site1
 #     file_server
 # }
+
+# Landa Consultancy (landaconsultancyltd.com): /opt/caddy-sites/landa.caddy on the server.
+# Only landa*: the other files in that folder are already written out in this file by their guards.
+import /etc/caddy/sites/landa*.caddy

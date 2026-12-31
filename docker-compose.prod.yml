@@ -265,6 +265,7 @@ services:
       - frontend-net
       - backend-net
       - whk-edge-net      # external — keeps sms-caddy able to reach WHK containers across recreates
+      - landa-proxy-net   # external — same, for Landa Consultancy
 
   dozzle:
     # PINNED: ":latest" floated to v10, which dropped DOZZLE_USERNAME/PASSWORD
@@ -309,4 +310,7 @@ networks:
   whk-edge-net:
     external: true
   whk-db-net:
+    external: true
+  # Landa Consultancy's proxy net, created on the server by Landa's own setup.
+  landa-proxy-net:
     external: true
